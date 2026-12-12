@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is a **Storybook 10** workspace for building and documenting UI components with:
+This repository is a **Storybook 11** workspace for building and documenting UI components with:
 
 - **Storybook HTML + Vite**
 - **Twig** templates

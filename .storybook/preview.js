@@ -6,25 +6,6 @@ import { INITIAL_VIEWPORTS, MINIMAL_VIEWPORTS } from 'storybook/viewport';
 
 const preview = {
   parameters: {
-    options: {
-      storySort: {
-        order: [
-          'Documentation',
-          // ['Introduction', 'Installation', 'Theme Setup', 'Theme Usage', '*'],
-          'Foundations',
-          ['headings', '*'],
-          'Utilities',
-          'Sections',
-          ['Content'],
-          'Components',
-          // ['Alert', 'Badge', 'Button', 'Link', 'Card', 'Tabs', 'Section', ['Section', '*'], '*'],
-          'Pages',
-          'Recipes',
-          'Examples',
-        ],
-      },
-    },
-
     viewport: {
       options: {
         ...INITIAL_VIEWPORTS,

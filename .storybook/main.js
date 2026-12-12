@@ -67,6 +67,22 @@ const config = {
       },
     });
   },
+  storySorts: [
+    {
+      order: [
+        'Documentation',
+        'Foundations',
+        ['headings', '*'],
+        'Utilities',
+        'Sections',
+        ['Content'],
+        'Components',
+        'Pages',
+        'Recipes',
+        'Examples',
+      ],
+    },
+  ],
 };
 
 export default config;

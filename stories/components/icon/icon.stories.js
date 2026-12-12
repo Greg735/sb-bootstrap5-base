@@ -23,7 +23,6 @@ export default {
       control: {
         type: 'select',
       },
-      defaultValue: 'vignette',
       options: constants.icons_all.options,
       description: '**Options**',
       table: {

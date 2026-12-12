@@ -18,11 +18,11 @@ export default {
   tags: ['autodocs'],
   args: {},
   argTypes: {
-    indicators: { control: 'boolean', defaultValue: true },
-    controls: { control: 'boolean', defaultValue: true },
-    autoplay: { control: 'boolean', defaultValue: true },
-    carousel_height: { control: 'number', defaultValue: null },
-    carousel_id: { control: 'text', defaultValue: 'carouselExample' },
+    indicators: { control: 'boolean' },
+    controls: { control: 'boolean' },
+    autoplay: { control: 'boolean' },
+    carousel_height: { control: 'number' },
+    carousel_id: { control: 'text' },
     carousel_classes: {
       control: 'array',
       description: 'Array of classes',
@@ -32,25 +32,6 @@ export default {
     },
     items: {
       control: 'object',
-      defaultValue: [
-        {
-          src: '/img/stories/picsum/555-800x600.jpg',
-          alt: 'First slide',
-          html_content: '<h1 class="mt-5">First Slide</h1>',
-        },
-        {
-          src: '/img/stories/picsum/554-800x600.jpg',
-          alt: 'Second slide',
-          caption: 'Second Slide Label',
-          subcaption: 'Some representative placeholder content for the second slide.',
-        },
-        {
-          src: '/img/stories/picsum/553-800x600.jpg',
-          alt: 'Third slide',
-          caption: 'Third Slide Label',
-          subcaption: 'Some representative placeholder content for the third slide.',
-        },
-      ],
     },
   },
 };

@@ -20,9 +20,6 @@ export default {
   argTypes: {
     message_list: {
       control: 'object',
-      defaultValue: {
-        info: ['This is an important text for the user to read'],
-      },
     },
   },
 };

@@ -22,7 +22,6 @@ export default {
       control: {
         type: 'select',
       },
-      defaultValue: '',
       options: constants.icons_home.options,
       description: '**Options**',
       table: {

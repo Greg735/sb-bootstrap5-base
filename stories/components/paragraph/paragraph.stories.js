@@ -32,7 +32,6 @@ export default {
     },
     type: {
       control: { type: 'select' },
-      defaultValue: 'primary',
       options: ['success', 'danger', 'warning', 'info'],
       table: {
         require: 'true',

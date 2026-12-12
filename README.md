@@ -1,6 +1,6 @@
 # Storybook Bootstrap 5
 
-A **Storybook 10** workspace for building and documenting UI components with **Twig** templates and **Bootstrap 5**, designed to be reused in a Drupal theme.
+A **Storybook 11** workspace for building and documenting UI components with **Twig** templates and **Bootstrap 5**, designed to be reused in a Drupal theme.
 
 - **Storybook** `@storybook/html-vite` (HTML + Vite)
 - **Twig** compiled by `vite-plugin-twig-drupal` (its `drupal-twig-extensions` import is satisfied by an empty local module, `packages/drupal-twig-extensions`: components use no Drupal-specific Twig filter)

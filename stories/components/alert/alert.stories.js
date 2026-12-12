@@ -30,7 +30,6 @@ export default {
       control: {
         type: 'select',
       },
-      defaultValue: 'primary',
       options: constants.colors.actions.options,
       description: '**Options**',
       table: {

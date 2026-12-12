@@ -19,7 +19,6 @@ export default {
     separator_classes: {
       control: 'array',
       description: 'CSS classes to apply to the separator.',
-      defaultValue: null,
       table: {
         type: { summary: 'array' },
         defaultValue: { summary: 'null' },

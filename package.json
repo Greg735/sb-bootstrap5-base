@@ -40,7 +40,7 @@
     "bootstrap-icons": "^1.13.2",
     "bs5-lightbox": "^1.8.5",
     "concurrently": "^10.0.6",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.1.1",
     "drupal-twig-extensions": "file:packages/drupal-twig-extensions",
     "eslint": "^10.13.0",
     "eslint-config-prettier": "^10.1.8",
